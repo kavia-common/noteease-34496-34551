@@ -1,45 +1,27 @@
-# vue-kavia
+# NoteEase Frontend (Vue 3 + Vite)
 
-This template should help get you started developing with Vue 3 in Vite.
+This is a simple, modern notes application following the "Ocean Professional" theme.
 
-## Recommended IDE Setup
+- Two‑pane layout (Sidebar + Editor)
+- Create, edit (title + body), delete with confirmation
+- Search/filter by title; sort by last updated
+- Autosave (500ms debounce) and Save button
+- Local persistence using localStorage (`notes_app_data_v1`)
+- Smooth transitions, rounded corners, subtle shadows, and gradients
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Getting started
 
-## Type Support for `.vue` Imports in TS
+- npm install
+- npm run dev
+- Visit http://localhost:3000
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+## Structure
 
-## Customize configuration
+- src/store/notesStore.ts — Pinia store with localStorage persistence
+- src/components/Sidebar.vue — Notes list, search, and actions
+- src/components/Editor.vue — Title/body editor with autosave and Save button
+- src/assets/styles/theme.css — Theme tokens and UI patterns
+- src/assets/styles/base.css — Global layout and transitions
+- src/App.vue — App shell composing Sidebar and Editor
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Run Unit Tests with [Vitest](https://vitest.dev/)
-
-```sh
-npm run test:unit
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+For more details, see README_NOTES_APP.md.
